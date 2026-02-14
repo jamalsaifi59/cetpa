@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color change progaram</title>
+    <style>
+        #firstdiv{
+            background-color: rgb(255, 99, 71);
+            width: 500px;
+            height: 100px;
+            margin: auto;
+        }
+    </style>
+    <script src="./colorchange.js">
+
+    </script>
+</head>
+<body>
+    <div id="firstdiv" style="text-align: center; border-style: outset;">
+        <h1 id="color_headind">rgb(255, 99, 71)</h1>
+    </div>
+    <div style="margin: 100px; font-size: large;">
+        <label for="id_red">Red (0,255)</label>
+        <input id="id_red"onchange="range_onchange()"type="range" min="0" max="255" step="1" value="255">
+        <button>+</button>
+    </div>
+    <div style="margin: 100px;">
+        <label for="id_green">Green(0,99)</label>
+        <input id="id_green"onchange="range_onchange()"type="range" min="0" max="255" step="1" value="99">
+         <button>+</button>
+    </div>
+    <div style="margin: 100px; " >
+        <label for="id_blue">Blue(0,71)</label>
+        <input id="id_blue" onchange="range_onchange()"type="range" min="0" max="255" step="1" value="71">
+         <button>+</button>
+    </div>
+</body>
+</html>

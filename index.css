@@ -1,0 +1,139 @@
+/* *{
+    margin:0px,
+    padding:0%,
+} */
+body{
+    background-image:linear-gradient (rgba(230, 76, 102, 0.836), rgba(219, 89, 29, 0.2));
+    /* background-image: url(https://wallpapercave.com/wp/wp11089675.jpg); */
+    background-size: 100%;
+    background-repeat: no-repeat;
+    flex-wrap: wrap;
+     /* margin-top: 80px; */
+}
+  
+  
+  
+
+
+.container{
+    width:1600px;
+    height: 800px;
+    display:flex;
+    flex-direction: row;
+    color: rgba(34, 212, 212, 0.849);
+    font-size:40px;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    top: 40px;
+    background-color:rgba(148, 33, 33, 0.253);
+    background-image: url(https://wallpapercave.com/wp/wp11089679.jpg);
+    background-repeat: No-repeat;
+    background-size: 100%;
+    
+    border-radius: 8%;
+   
+    
+} 
+
+
+@media (max-width:768px) {
+    body{
+        background-color: rgba(219, 116, 19, 0.438);
+       
+    }
+
+}
+.item{
+    width: 35vw;
+    height: 30vh;
+    background-color: rgba(230, 28, 28, 0.938);
+    margin: 10px;
+    flex-direction: row;
+    box-sizing: content-box;
+    
+}
+.box1{
+
+   
+    width: 150px;
+    height: 300px;
+    background-image: url(https://wallpapercave.com/wp/wp11089683.jpg);
+    
+}
+
+header{
+    width: 100%;
+    /* height: 50%;
+    background-color: rgba(231, 77, 77, 0.247); */
+    
+}
+.navsection{
+    width: 100%; height: 30px;
+    display: flex; justify-content: space-around;
+    /* align-items: center;  */
+    margin-top:  0px;
+    background-color: rgba(88, 81, 81, 0.226)
+   
+}
+.logo{
+    width: 50%;
+    color: red;
+    /* background-image: linear-gradient(rgba(48, 46, 46, 0.432), rgba(228, 87, 87, 0.452)); */
+    padding-left: 30px ,;
+    box-sizing: border-box;
+    font-size: 50px;
+    ;
+    
+}
+nav{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    background-image: linear-gradient(rgba(187, 169, 169, 0.884), rgba(248, 16, 16, 0.918)); 
+    font-size: 30px; 
+    display:inline-flex;
+    
+   
+}
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black; font-size: 30px;
+    position: relative; 
+    margin: 0%;
+    padding: 0;
+}
+nav a:before{
+    content: "";
+    position: absolute;
+    top: 110%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    border-bottom: 2px solid black;
+    transition: all 0.4s linear;
+    display: inline-flex;
+
+}
+nav a:hover::before{
+    width: 100%;
+}
+.rightside{
+    color: black;
+}
+
+/* .leftside .btn1{
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 15px;
+    text-align: center;
+    padding: 12px 25px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    display: inline-block;
+    margin-right: 50px;
+    color: rgba(93, 190, 190, 0.671); */
+    
+     
+

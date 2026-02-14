@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Managment System</title>
+    <style>
+        table,td,th,tr{
+            border: 3px solid black ;
+
+        }
+    </style>
+</head>
+<body style=" background-color:rgba(223, 163, 73, 0.863); padding: 500px;">
+    <h1>Customer Managment System</h1>
+    <table>
+        <tr>
+            <td colspan="2"><label for="txtId">Enter Id</label></td>
+            <td><input colspan="2" id="txtId" type="text" placeholder="Enter Numeric Id"></td>
+        </tr>
+        <tr>
+            <td colspan="2"><label for="txtName">Enter Name</label></td>
+            <td><input colspan="2" id="txtName" type="text" placeholder="Enter Name"></td>
+        </tr>
+        <tr>
+            <td colspan="2"><label for="txtAddress">Enter Address</label></td>
+            <td><input colspan="2" id="txtAddress" type="text" placeholder="Enter Address"></td>
+        </tr>
+
+        <tr>
+            <td colspan="2"><label for="txtMobileNo">Enter MobileNo</label></td>
+            <td><input  id="txtMobileNo" type="text" placeholder="Enter MobileNo"></td>
+        </tr>
+        <tr>
+            <td colspan="2"><label for="fileuploadImage">fileuploadImage</label></td>
+            <td><input colspan="2" id="txtNameuploadImage" type="text" placeholder="Enter Name"></td>
+        </tr>
+            <tr>
+                 <td><input   id="btnAdd"    onclick="btnAdd_Click()"    type="button" value="Add"></td>
+                 <td><input   id="btnSearch" onclick="btnSearch_Click()" type="button" value="Search"></td>
+                 <td><input   id="btnDelete" onclick="btnDelete_Click()" type="button" value="Delete"></td>
+                 <td><input   id="btnModify" onclick="btnModify_Click()" type="button" value="Modify"></td>
+                 
+            </tr>
+            <tr>
+                <td><input   id="btnPrev" onclick="btnPrev_Click()" type="button" value="Previous"></td>
+                <td><input   id="btnNext" onclick="btnNext_Click()" type="button" value="Next"></td>
+                <td><input   id="btnFirst" onclick="btnFirst_Click()"type="button" value="First"></td>
+                <td><input   id="btnLast" onclick="btnLast_Click()" type="button" value="Last"></td>
+                
+           </tr>
+
+    </table>
+    <script src="./customer.js"></script>
+</body>
+</html>
